@@ -7,3 +7,5 @@ Purpose of Flask. Flask is a web application framework that allows you to execut
 
 
 Now you are ready. You can also run "[folder]\Scripts\activate" in myproject folder to activate your virtual environment and run the python file. For example, please look at screenshot below.
+
+<img width="1322" alt="Screen Shot 2023-10-09 at 11 22 50 PM" src="https://github.com/jefftruong/cafeteria-rating-system/assets/86801803/b95c51ac-3acd-4cf1-b5e3-9cda89f21f91">
