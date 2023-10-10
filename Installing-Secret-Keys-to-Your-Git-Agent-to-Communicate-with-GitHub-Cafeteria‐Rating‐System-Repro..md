@@ -20,3 +20,5 @@ $ eval "$(ssh-agent -s)"
 
 3. ssh-add ~/.ssh/id_ed25519  //This is the map the secret key to the agent. The agent is passed up to github during communication to the server to authenticate
 
+
+IMPORTANT: if you run into this issue while trying to add the keys "unprotected private key file permissions are too open," you need to remove other users' permission from those two id_xxxx files. You do this by right clicking on the files and going into it's info (on the MAC) or property (on window). You then, try to delete all the users that is NOT YOURSELF. If you can delete some of the user, assign "no access" to them. Afterward try to run the ssh-add again. 
