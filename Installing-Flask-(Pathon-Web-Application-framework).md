@@ -10,6 +10,7 @@ Now you are ready. You can also run "[folder]\Scripts\activate" in myproject fol
 
 <img width="1322" alt="Screen Shot 2023-10-09 at 11 22 50 PM" src="https://github.com/jefftruong/cafeteria-rating-system/assets/86801803/b95c51ac-3acd-4cf1-b5e3-9cda89f21f91">
 
+
 If you then bring up the browser and navigate to localhost:5000 you will see
 
 <img width="415" alt="Screen Shot 2023-10-09 at 11 27 42 PM" src="https://github.com/jefftruong/cafeteria-rating-system/assets/86801803/25fba1b1-3e07-4bf6-a6ec-ec901eecaa4c">
